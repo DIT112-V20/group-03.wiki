@@ -56,6 +56,14 @@ Requirements:
 * The car should be decelerated, if needed by the user.
 * There should be a speed limit, so that the user doesn’t damage the car (Constraint).
 
+### [Connect Car to the Internet](https://github.com/DIT112-V20/group-03/milestone/11)
+Requirements:
+* The car should be able establish a connection with the internet.
+
+### [Continuous Integration](https://github.com/DIT112-V20/group-03/milestone/12)
+Requirements:
+* The development process for the car should follow the CI guidelines (Constraint).
+
 
 
 
