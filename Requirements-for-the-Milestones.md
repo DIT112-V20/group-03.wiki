@@ -37,6 +37,7 @@ Requirements:
 
 ### [Integrate Camera to the Car](https://github.com/DIT112-V20/group-03/milestone/9)
 Requirements:
+* The camera should be provided for connection to the car.
 * The camera should be physically able to connect to the car.
 * The camera should support the wi-fi cast onto the web application, while being connected to the car.
 
