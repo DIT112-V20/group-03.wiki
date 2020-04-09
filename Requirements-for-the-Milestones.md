@@ -1,6 +1,7 @@
 # Welcome to the group-03 wiki!
 
 ## Milestones
+### **Please Note:** The additional Requirements that we have captured while working with the milestones are displayed in the issues along with user stories. The Requirements you shall find here on this wiki page are the requirements for the complete product of the milestones, but, as said, we are coming up with more requirements to integrate as we work with separate issues.
 
 ### [Basic Movement](https://github.com/DIT112-V20/group-03/milestone/2)
 Requirements:
