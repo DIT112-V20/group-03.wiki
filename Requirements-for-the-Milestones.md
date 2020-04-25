@@ -72,7 +72,9 @@ Requirements:
 
 ### [CI Implementation](https://github.com/DIT112-V20/group-03/milestone/14)
 Requirements:
-* 
+* All commits should be automatically built after every push.
+* All code should have in excess of 90% unit test line coverage before being merged.
+* All Units tests should be required to pass, before merge into master is allowed.
 
 
 
