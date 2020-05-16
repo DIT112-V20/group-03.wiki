@@ -1,6 +1,6 @@
 ## Planning of Sprint #5
 
-### Evaluation of Sprint #5
+## Evaluation of Sprint #5
 | Milestones / Tasks covered within sprint #5 | Requirements covered with the respective milestone/task | Issues covered within Sprint #5 with the respective milestone/task | Any notes |
 | :---: | :---: | :---: | :---: |
 | [Web Application] - Auto redirect to HTTPS (Not Covered) | - | - | - |
