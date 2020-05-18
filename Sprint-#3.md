@@ -14,3 +14,13 @@
 
 ## Sprint #3 Evaluation
 02/05/2020
+### As a team, we have had very poor performance in this third sprint. We have discussed the reasons, and are committed to a strong 4th sprint.
+| Milestones / Tasks covered within Sprint #3 | Requirements covered with the respective milestone/task | Issues covered within Sprint #3 with the respective milestone/task | Any notes |
+| :---: | :--- | :--- | :---: |
+| [Web Application] - Implement managers for the implemented models as well as authentication | <ul><li> The web application should have managers to keep track of the working models in memory as well as authentication. </li></ul> | <ul><li> [[Web Application] Implement managers for the implemented models as well as authentication. #41](https://github.com/DIT112-V20/group-03/issues/41) </li></ul> | - |
+| [Create API in the Web Application] (Not Complete) | - | - | - |
+| [Web Application] - Auto redirect to HTTPS (Not Complete) | - | - | - |
+| [Obstacle Avoidance] (Not Complete) | - | - | - |
+| [CI Implementation] (Not Complete) | - | - | - |
+| [Web Application - CSS] - Keep working on the CSS (No Progress) | - | - | - |
+
