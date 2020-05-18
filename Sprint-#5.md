@@ -1,6 +1,8 @@
 ## Planning of Sprint #5
+09/05/2020
 
 ## Evaluation of Sprint #5
+16/05/2020
 | Milestones / Tasks covered within sprint #5 | Requirements covered with the respective milestone/task | Issues covered within Sprint #5 | Any notes |
 | :---: | :--- | :--- | :---: |
 | [Web Application] - Auto redirect to HTTPS (Not Covered) | - | - | - |
