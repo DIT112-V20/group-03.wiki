@@ -1,0 +1,10 @@
+## Planning of Sprint #1
+| Milestones / tasks to be covered in Sprint #1 | Requirements to be covered with the according milestone / task | Issues | Any notes |
+| :---: | :--- | :--- | :---: |
+| [Basic Movement] (Complete Milestone) | <ul><li> The car should be able to go forward and backwards. </li><li> The car should be able to turn left and right. </li><li> The car should be able to brake. </li></ul> | <ul><li> [Basic Movement #12](https://github.com/DIT112-V20/group-03/issues/12) | - |
+| [Collision Avoidance] (Complete Milestone) | <ul><li> When the car detects something it will collide with, it should be able to prevent it from happening by braking(See the “Basic MovemeThe car should be able to detect when it is about to run into an obstacle. </li></ul> | <ul><li> [Allow the car recognize the distance to an obstacle. #8](https://github.com/DIT112-V20/group-03/issues/8) </li><li> [Make the car stop at a distance of our choosing after detecting the obstacle #9](https://github.com/DIT112-V20/group-03/issues/9) </li><li> [Collision Avidance Feature #13](https://github.com/DIT112-V20/group-03/pull/13) (Only a pull request, but it exists as an issue) </li><li> [Collision Avoidance Feature (aka Basic obstacle avoidance) #14](https://github.com/DIT112-V20/group-03/pull/14) </li><li> [https://github.com/DIT112-V20/group-03/pull/16](https://github.com/DIT112-V20/group-03/pull/15)</li></ul> | - |
+| [Web Application] -  Learn basics of web application, ”Hello World”, and foundation. | <ul><li> The website should have the basic display, “Hello World”. </li><li> The website should be accessible by all members, and only for the members to work on (Constraint). </li></ul> | <ul><li> [”Hello World”, foundation. #10](https://github.com/DIT112-V20/group-03/issues/10) </li><li> [[Web Application] - Learn basics of web application. #11](https://github.com/DIT112-V20/group-03/issues/11) </li><li> [Created "Hello World" web application using Spring boot. #16](https://github.com/DIT112-V20/group-03/pull/16) </li></ul> | - |
+
+***
+
+## Evaluation of Sprint #1
