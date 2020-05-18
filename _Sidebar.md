@@ -10,5 +10,9 @@ We have weekly meetings every Saturday, at 1400 (as that is the due date of the 
 * [Sprint #6](https://github.com/DIT112-V20/group-03/wiki/Sprint-%236)
 * Sprint #7
 
+You can also view our google docs where we keep our presentations and such by this link:
+https://drive.google.com/drive/folders/1fJDheR-fqn5otakv2rAzSQNwhUHjxaze?usp=sharing
+
+
 
 
