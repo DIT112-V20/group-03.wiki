@@ -7,6 +7,8 @@
 | [CI Implementation] | <ul><li> All commits should be automatically built after every push. </li><li> All code should have in excess of 90% unit test line coverage before being merged. </li><li> All Units tests should be required to pass before merge into master is allowed. </li></ul> | <ul><li> [[CI] - CI Build #54 ](https://github.com/DIT112-V20/group-03/issues/54) </li><li> [[CI] - Run unit tests #57 ](https://github.com/DIT112-V20/group-03/issues/57) </li><li> [ [Car] - Write unit tests for code written thus far #56](https://github.com/DIT112-V20/group-03/issues/56) | - |
 | [Connecting the Car to the Web Application] - Complete Milestone | <ul><li> The car should be able to establish an internet connection with the web application so the user can be able to control it either remotely or physically. </li></ul> | <ul><li> [[Car] - Connect the car to the quarOnline API #25](https://github.com/DIT112-V20/group-03/issues/25) </li></ul> | - |
 
+***
+
 ## Evaluation of Sprint #5
 16/05/2020
 | Milestones / Tasks covered within sprint #5 | Requirements covered with the respective milestone/task | Issues covered within Sprint #5 | Any notes |
