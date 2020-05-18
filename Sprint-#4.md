@@ -14,7 +14,7 @@
 
 ## Sprint #4 Evaluation
 09/05/2020
-| Milestones / Tasks covered within sprint #4. | Requirements covered with the respective milestone/task | Issues covered within Sprint #4 with the respective milestone/task | Any notes |
+| Milestones / Tasks covered within sprint #4. | Requirements covered with the respective milestone/task | Issues covered within Sprint #4 | Any notes |
 | :---: | :--- | :--- | :---: |
 | [Create API in the Web Application] (Completed Milestone) | <ul><li> The web application should have a fully working API integrated to send and receive commands to the car. </li></ul> | <ul><li> [ [Create API in the web application] - Finish this milestone. #43](https://github.com/DIT112-V20/group-03/issues/43) </li> </ul> | - |
 | [Web Application] - Implement managers for the implemented models as well as authentication (Completed Milestone) | <ul><li> The web application should have managers to keep track of the working models in memory as well as authentication. </li></ul> | <ul><li> [[Web Application] Implement managers for the implemented models as well as authentication. #41](https://github.com/DIT112-V20/group-03/issues/41) </li></ul> | - |
