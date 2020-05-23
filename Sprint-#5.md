@@ -1,4 +1,4 @@
-## Planning of Sprint #5
+## Sprint #5 Planning
 09/05/2020
 | Milestones / tasks to be covered in Sprint #5 | Requirements to be covered with the according milestone / task | Issues | Any notes |
 | :---: | :--- | :--- | :---: |
@@ -9,7 +9,7 @@
 
 ***
 
-## Evaluation of Sprint #5
+## Sprint #5 Evaluation
 16/05/2020
 | Milestones / Tasks covered within sprint #5 | Requirements covered with the respective milestone/task | Issues covered within Sprint #5 | Any notes |
 | :---: | :--- | :--- | :---: |
