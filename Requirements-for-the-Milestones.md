@@ -50,7 +50,7 @@ Requirements:
 ### [Speedometer](https://github.com/DIT112-V20/group-03/milestone/4)
 Requirements:
 * The estimated car velocity should be displayed in the web application.
-* The velocity should be measured in distance/time (km/h) (Constraint).
+* The velocity should be measured in distance/time (m/s) (Constraint).
 
 ### [Velocity Control](https://github.com/DIT112-V20/group-03/milestone/1)
 Requirements:
