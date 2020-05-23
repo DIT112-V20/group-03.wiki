@@ -1,4 +1,0 @@
-We have weekly meetings every Saturday, at 1400 (as that is the due date of the sprints in this project).
-We split the [Milestones](https://github.com/DIT112-V20/group-03/milestones) into seperate tasks and assign group members to the specific task inside of the milestone, and later add the tasks into github as [issues](https://github.com/DIT112-V20/group-03/issues) along with the user stories. We do this to plan the sprints, and also to evaluate the sprints that are done, including the requirements.
-
-You can find all the documentation for our progression and sprint plannings, along with the sprint evaluations and requirements tracing [here](https://drive.google.com/drive/folders/1fJDheR-fqn5otakv2rAzSQNwhUHjxaze?usp=sharing).
