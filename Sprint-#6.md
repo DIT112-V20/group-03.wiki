@@ -9,3 +9,6 @@
 ***
 
 ## Sprint #6 Evaluation
+23/05/2020
+| Milestones / Tasks covered within sprint #6 | Requirements covered with the respective milestone/task | Issues covered within Sprint #6 | Any notes |
+| :---: | :--- | :--- | :---: |
