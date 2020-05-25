@@ -1,4 +1,4 @@
-## Planning of Sprint #1
+## Sprint #1 Planning
 02/04/2020
 ### Please note: This sprint planning was done at our very first group meeting. It has a fairly different structure with its issues, for an example, some don't have user stories within. That is because we were not quite on track with the issue structures, but the problem is absent on the following sprints.
 | Milestones / tasks to be covered in Sprint #1 | Requirements to be covered with the according milestone / task | Issues | Any notes |
@@ -9,7 +9,7 @@
 
 ***
 
-## Evaluation of Sprint #1
+## Sprint #1 Evaluation
 18/04/2020
 | Milestones / Tasks covered within Sprint #1 | Requirements covered with the respective milestone / task | Issues covered within Sprint #1 | Any notes |
 | :---: | :--- | :--- | :---: |
