@@ -7,7 +7,7 @@
 ### Access Security
 * With this feature, the user can verify their identity with viable account information. See "_[User Authorization](https://github.com/DIT112-V20/group-03/milestone/7)_" for reference.
 ### Joystick Control
-* With this feature, we allow the user to control the car via our web application. On the web application, is a camera feed that shows real-time POV of the car. The user can click anywhere on the camera feed to use the joystick in order to steer the car in any direction. See "_[Web Application](https://github.com/DIT112-V20/group-03/milestone/6)_" for reference.
+* With this feature, we allow the user to control the car via our web application. On the web application, is a camera feed that shows real-time POV of the car. The user can click anywhere on the camera feed to use the joystick in order to steer the car in any direction. See "_[Web Application](https://github.com/DIT112-V20/group-03/milestone/6)_" and "_[Basic Movement](https://github.com/DIT112-V20/group-03/milestone/2)_" for reference.
 
 ***
 
