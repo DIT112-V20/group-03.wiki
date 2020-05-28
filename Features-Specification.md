@@ -20,6 +20,6 @@
 ***
 
 ## General Features (Maybe find a better naming for this?)
-###[CI Implementation](https://github.com/DIT112-V20/group-03/milestone/14)
+### [CI Implementation](https://github.com/DIT112-V20/group-03/milestone/14)
 ### [Continious Integration ](https://github.com/DIT112-V20/group-03/milestone/12)
 ### [Create API in the Web Application](https://github.com/DIT112-V20/group-03/milestone/13)
