@@ -16,6 +16,8 @@
 * [Collision Avoidance](https://github.com/DIT112-V20/group-03/milestone/5)
 * [Basic Movement](https://github.com/DIT112-V20/group-03/milestone/2)
 
+***
+
 ## General Features (Maybe find a better naming for this?)
 * [CI Implementation](https://github.com/DIT112-V20/group-03/milestone/14)
 * [Create API in the Web Application](https://github.com/DIT112-V20/group-03/milestone/13)
