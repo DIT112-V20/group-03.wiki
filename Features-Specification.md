@@ -1,11 +1,13 @@
 ## Web Application Features
 ### Car POV
-* With this feature, we allow users to inspect the car's POV in real-time, as long as they are on the web application. See "_[Connect Camera to the Web Application](https://github.com/DIT112-V20/group-03/milestone/8)_" and "_[Integrate Camera to the Car](https://github.com/DIT112-V20/group-03/milestone/9)_" milestones for referance.
+* With this feature, we allow the user to inspect the car's POV in real-time, as long as they are on the web application. See "_[Connect Camera to the Web Application](https://github.com/DIT112-V20/group-03/milestone/8)_" and "_[Integrate Camera to the Car](https://github.com/DIT112-V20/group-03/milestone/9)_" milestones for referance.
 ### Speed Controlling and Tracking
-* With this feature, we allow users to inspect the velocity of the car in real-time. The speed is displayed in meters per second (m/s), and it updates as the car speeds up and slows down in any given direction. See "_[Speedometer](https://github.com/DIT112-V20/group-03/milestone/4)_" for referance. 
-* Users can use the joystick on the web application to control the car's velocity. The velocity is determined by the distance of the joystick knob from the center of the joystick controller circle. See "_[Velocity Control](https://github.com/DIT112-V20/group-03/milestone/1)_" for referance. 
+* With this feature, we allow the user to inspect the velocity of the car in real-time. The speed is displayed in meters per second (m/s), and it updates as the car speeds up and slows down in any given direction. See "_[Speedometer](https://github.com/DIT112-V20/group-03/milestone/4)_" for referance. 
+* The user can use the joystick on the web application to control the car's velocity. The velocity is determined by the distance of the joystick knob from the center of the joystick controller circle. See "_[Velocity Control](https://github.com/DIT112-V20/group-03/milestone/1)_" for referance. 
 ### Access Security
 * With this feature, the user can verify their identity with viable account information. See "_[User Authorization](https://github.com/DIT112-V20/group-03/milestone/7)_" for reference.
+### Joystick Control
+* With this feature, we allow the user to be able to controll the car via a web application. On the web application, is a camera feed that shows real-time POV of the car. The user can click anywhere on the camera feed to use the joystick in order to steer the car in any direction. 
 ### [Web Application](https://github.com/DIT112-V20/group-03/milestone/6)
 
 ***
