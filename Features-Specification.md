@@ -3,10 +3,9 @@
 > With this feature, we allow users to inspect the car's POV in real-time, as long as they are on the web application. See "_[Connect Camera to the Web Application](https://github.com/DIT112-V20/group-03/milestone/8)_" and "_[Integrate Camera to the Car](https://github.com/DIT112-V20/group-03/milestone/9)_" milestones for referance.
 ### [Connect the Car to Web Application](https://github.com/DIT112-V20/group-03/milestone/3)
 > 
-### Speed Tracking
-> With this feature, we allow users to inspect the velocity of the car in real-time. The speed is displayed in meters per second (m/s), and it updates as the car speeds up and slows down in any given direction. See "_[Speedometer](https://github.com/DIT112-V20/group-03/milestone/4)_" for referance.
+### Speed Controlling and Tracking
+> With this feature, we allow users to inspect the velocity of the car in real-time. The speed is displayed in meters per second (m/s), and it updates as the car speeds up and slows down in any given direction. See "_[Speedometer](https://github.com/DIT112-V20/group-03/milestone/4)_" for referance. Users can use the joystick on the web application to control the car's velocity. The velocity is determined by the distance of the joystick knob from the center of the joystick controller circle. See "_[Velocity Control](https://github.com/DIT112-V20/group-03/milestone/1)_" for referance._" for referance.
 ### [User Authorization](https://github.com/DIT112-V20/group-03/milestone/7)
-### [Velocity Control](https://github.com/DIT112-V20/group-03/milestone/1)
 ### [Web Application](https://github.com/DIT112-V20/group-03/milestone/6)
 
 ***
