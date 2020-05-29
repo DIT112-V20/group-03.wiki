@@ -12,12 +12,12 @@
 ***
 
 ## Car Features
-### [Basic Movement](https://github.com/DIT112-V20/group-03/milestone/2)
-### [Collision Avoidance](https://github.com/DIT112-V20/group-03/milestone/5)
-### [Connect Car to the Internet](https://github.com/DIT112-V20/group-03/milestone/11)
-### [Connect the Car to Web Application](https://github.com/DIT112-V20/group-03/milestone/3)
-### [Obstacle Avoidance](https://github.com/DIT112-V20/group-03/milestone/10)
-### [Velocity Control](https://github.com/DIT112-V20/group-03/milestone/1)
+### Car Movement
+* With this feature, the user can remotely move the car from any distance. See "_[Basic Movement](https://github.com/DIT112-V20/group-03/milestone/2)_", "_[Connect Car to the Internet](https://github.com/DIT112-V20/group-03/milestone/11)_", "_[Connect the Car to Web Application](https://github.com/DIT112-V20/group-03/milestone/3)_" and "_[Velocity Control](https://github.com/DIT112-V20/group-03/milestone/1)_" for reference.
+### Collision Avoidance
+* With this feature, the car can not collide with detected obstacles. The user can steer the car without concern for impact damage. See "_[Collision Avoidance](https://github.com/DIT112-V20/group-03/milestone/5)_" for reference.
+### Obstacle Avoidance
+* With this feature, the car automatically dodges detected obstacles. The user does not have to take evasive action by themselves. See "_[Obstacle Avoidance](https://github.com/DIT112-V20/group-03/milestone/10)_" for reference.
 
 ***
 
