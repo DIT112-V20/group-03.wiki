@@ -13,7 +13,7 @@
 
 ## Car Features
 ### Car Movement
-* With this feature, the user can remotely move the car from any distance. See "_[Basic Movement](https://github.com/DIT112-V20/group-03/milestone/2)_", "_[Connect Car to the Internet](https://github.com/DIT112-V20/group-03/milestone/11)_", "_[Connect the Car to Web Application](https://github.com/DIT112-V20/group-03/milestone/3)_" and "_[Velocity Control](https://github.com/DIT112-V20/group-03/milestone/1)_" for reference.
+* With this feature, the user can remotely move the car freely. See "_[Basic Movement](https://github.com/DIT112-V20/group-03/milestone/2)_", "_[Connect Car to the Internet](https://github.com/DIT112-V20/group-03/milestone/11)_", "_[Connect the Car to Web Application](https://github.com/DIT112-V20/group-03/milestone/3)_" and "_[Velocity Control](https://github.com/DIT112-V20/group-03/milestone/1)_" for reference.
 ### Collision Avoidance
 * With this feature, the car can not collide with detected obstacles. The user can steer the car without concern for impact damage. See "_[Collision Avoidance](https://github.com/DIT112-V20/group-03/milestone/5)_" for reference.
 ### Obstacle Avoidance
