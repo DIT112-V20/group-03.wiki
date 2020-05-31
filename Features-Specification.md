@@ -21,6 +21,6 @@
 
 ***
 
-## General Features (Maybe find a better naming for this?)
-### [CI Implementation](https://github.com/DIT112-V20/group-03/milestone/14)
-### [Continious Integration ](https://github.com/DIT112-V20/group-03/milestone/12)
+## General Features 
+### Continuously Integrated System
+* With this feature, we allow the system to have a continous unit test dyanmic, so that we ensure the system is safe for usage at all times for users. It is also a great feature to have from the developers point of view, because we ensure that our system continiously gets checked for better reliability on the code aspect. See "_[CI Implementation](https://github.com/DIT112-V20/group-03/milestone/14)_" and "_[Continious Integration ](https://github.com/DIT112-V20/group-03/milestone/12)_" for reference.
